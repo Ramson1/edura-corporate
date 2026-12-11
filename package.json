@@ -1,0 +1,27 @@
+{
+  "name": "edura-corporate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official Edura corporate website — school management ecosystem by Black-Box Tech.",
+  "scripts": {
+    "dev": "next dev -p 3202",
+    "build": "next build",
+    "start": "next start -p 3202"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.2",
+    "next": "16.1.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-icons": "^5.5.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "postcss": "^8.5.0",
+    "tailwindcss": "^4.1.0"
+  },
+  "overrides": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  }
+}
