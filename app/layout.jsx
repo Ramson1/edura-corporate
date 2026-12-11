@@ -54,7 +54,16 @@ export const metadata = {
     description: "A smarter way to run your school. Reduce costs, improve accountability and grow.",
     images: ["/og-edura.png"],
   },
-  icons: { icon: "/favicon.ico?v=6", apple: "/apple-touch-icon.png" },
+  manifest: "/manifest.webmanifest",
+  icons: {
+    icon: [
+      { url: "/favicon.ico?v=8", sizes: "any" },
+      { url: "/icon-192.png?v=8", type: "image/png", sizes: "192x192" },
+      { url: "/icon-512.png?v=8", type: "image/png", sizes: "512x512" },
+    ],
+    shortcut: "/favicon.ico?v=8",
+    apple: "/apple-touch-icon.png?v=8",
+  },
 };
 
 export const viewport = {
