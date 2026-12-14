@@ -10,6 +10,7 @@ import { SITE, whatsappUrl } from "../../lib/site";
 const explore = [
   ["Solutions", "/solutions"],
   ["Platform", "/platform"],
+  ["Live demo apps", "/demo-apps"],
   ["Benefits", "/benefits"],
   ["School websites", "/solutions#website"],
   ["How it works", "/platform#implementation"],

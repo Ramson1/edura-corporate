@@ -5,6 +5,7 @@ import {
   RiQuestionAnswerLine,
   RiWhatsappLine,
 } from "react-icons/ri";
+import LiveDemoCTA from "../../components/site/LiveDemoCTA";
 import PageHero from "../../components/site/PageHero";
 import DemoForm from "../../components/site/DemoForm";
 import Reveal from "../../components/site/Reveal";
@@ -93,6 +94,8 @@ export default function DemoPage() {
           </Reveal>
         </div>
       </section>
+
+      <LiveDemoCTA />
 
       <section className="section section--soft">
         <div className="container">

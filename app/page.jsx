@@ -14,6 +14,7 @@ import {
 import BrowserFrame from "../components/site/BrowserFrame";
 import ContactCTA from "../components/site/ContactCTA";
 import ImplementationSection from "../components/site/ImplementationSection";
+import LiveDemoCTA from "../components/site/LiveDemoCTA";
 import ProductTabs from "../components/site/ProductTabs";
 import Reveal, { Stagger, StaggerItem } from "../components/site/Reveal";
 import SectionHeading from "../components/site/SectionHeading";
@@ -261,6 +262,8 @@ export default function Home() {
       </section>
 
       <WebsiteBand />
+
+      <LiveDemoCTA />
 
       <section className="section section--navy">
         <div className="container">

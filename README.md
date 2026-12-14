@@ -37,11 +37,26 @@ npm start
 - `/solutions` — Solution hub with anchored sections
 - `/benefits` — Financial benefits and expense estimator
 - `/platform` — Platform ecosystem, offline capability and implementation
+- `/demo-apps` — Live portal links, portable app downloads and test-account request
 - `/about` — Edura and Black-Box Tech
 - `/demo` — Demo request via WhatsApp
 - `/contact` — Contact and WhatsApp sales
 - `/faq` — Sales objections and platform questions
 - `/privacy`, `/terms` — Legal pages
+
+## Live demos
+
+`/demo-apps` links to the live portals at:
+
+- `https://admin.edura.us.ci`
+- `https://student.edura.us.ci`
+- `https://staff.edura.us.ci`
+
+The Attendance APK and the portable Inventory and Offline CBT Windows apps are
+hosted as public assets on the GitHub release `demo-apps-v1` in this repository.
+The page links to the portable builds first, with installers as secondary
+downloads. Test accounts are created manually by the Edura team through
+WhatsApp; no demo credentials are published on the site.
 
 `/admissions` redirects to `/demo`; school-specific admissions belong to the separate school website service.
 

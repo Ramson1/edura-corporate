@@ -1,7 +1,7 @@
 import { SITE } from "../lib/site";
 
 export default function sitemap() {
-  const routes = ["", "/solutions", "/benefits", "/platform", "/about", "/demo", "/faq", "/contact", "/privacy", "/terms"];
+  const routes = ["", "/solutions", "/benefits", "/platform", "/demo-apps", "/about", "/demo", "/faq", "/contact", "/privacy", "/terms"];
   return routes.map((route) => ({
     url: `${SITE.url}${route}`,
     lastModified: new Date(),
