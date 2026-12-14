@@ -4,7 +4,7 @@ The official Edura marketing website for schools and school proprietors.
 
 **Brand:** Edura by Black-Box Tech  
 **Tagline:** A Smarter Education Era.  
-**Official email:** info@edura.us.ci
+**Email:** onyevid@gmail.com
 
 ## Stack
 

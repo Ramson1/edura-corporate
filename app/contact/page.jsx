@@ -11,7 +11,7 @@ import { SITE, whatsappUrl } from "../../lib/site";
 export const metadata = {
   title: "Contact Edura",
   description:
-    "Contact the Edura sales team by WhatsApp, phone or the official email info@edura.us.ci.",
+    "Contact the Edura sales team by WhatsApp, phone or email onyevid@gmail.com.",
 };
 
 export default function ContactPage() {

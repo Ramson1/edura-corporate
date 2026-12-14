@@ -44,7 +44,7 @@ export const metadata = {
       "One connected ecosystem for school administration, finance, CBT, attendance, inventory, parents and a free custom school website.",
     url: SITE.url,
     siteName: "Edura",
-    images: [{ url: "/og-edura.png", width: 1200, height: 630, alt: "Edura — A Smarter Education Era" }],
+    images: [{ url: "/og-edura.png?v=2", width: 1200, height: 630, alt: "Edura — A Smarter Education Era" }],
     locale: "en_NG",
     type: "website",
   },
@@ -52,7 +52,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Edura — A Smarter Education Era",
     description: "A smarter way to run your school. Reduce costs, improve accountability and grow.",
-    images: ["/og-edura.png"],
+    images: ["/og-edura.png?v=2"],
   },
   manifest: "/manifest.webmanifest",
   icons: {
