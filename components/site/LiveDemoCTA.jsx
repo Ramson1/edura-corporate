@@ -11,9 +11,9 @@ export default function LiveDemoCTA() {
             <span className="eyebrow">Try it yourself</span>
             <h2>Open the live demos or download the portable apps.</h2>
             <p>
-              Explore the admin, student and staff portals, or run Inventory and
-              Offline CBT directly from a Windows laptop. Demo logins are created
-              by our team on WhatsApp.
+              Explore the admin, student and staff portals, the demo school
+              website, or run Inventory and Offline CBT directly from a Windows
+              laptop. Demo logins are created by our team on WhatsApp.
             </p>
           </div>
           <div className="demo-banner-actions">

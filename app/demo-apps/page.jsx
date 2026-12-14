@@ -11,6 +11,7 @@ import {
   RiQuestionAnswerLine,
   RiWhatsappLine,
 } from "react-icons/ri";
+import BrowserFrame from "../../components/site/BrowserFrame";
 import ContactCTA from "../../components/site/ContactCTA";
 import PageHero from "../../components/site/PageHero";
 import Reveal from "../../components/site/Reveal";
@@ -19,6 +20,7 @@ import SiteIcon from "../../components/site/SiteIcon";
 import {
   DEMO_DOWNLOADS,
   DEMO_RELEASE_PAGE,
+  DEMO_WEBSITE,
   LIVE_DEMOS,
   demoAccessUrl,
 } from "../../lib/site";
@@ -28,7 +30,7 @@ const EXPLORE = [
     icon: RiGlobalLine,
     title: "Open a web portal",
     body:
-      "Use a test login to explore the admin, student or staff experience. Request one on WhatsApp above.",
+      "Use a test login to explore the admin, student or staff experience, or open the public demo school website.",
   },
   {
     icon: RiDownload2Line,
@@ -47,7 +49,7 @@ const EXPLORE = [
 export const metadata = {
   title: "Live Demo Apps",
   description:
-    "Open the live Edura admin, student and staff portals, or download the portable Inventory, Offline CBT and Attendance apps. Demo accounts are created by the Edura team on WhatsApp.",
+    "Open the live Edura admin, student and staff portals and demo school website, or download the portable Inventory, Offline CBT and Attendance apps. Demo accounts are created by the Edura team on WhatsApp.",
 };
 
 export default function DemoAppsPage() {
@@ -56,7 +58,7 @@ export default function DemoAppsPage() {
       <PageHero
         kicker="Live demo"
         title="Try Edura before the sales call."
-        body="Open the live portals, download the portable apps and explore at your own pace. Demo logins are created by our team on WhatsApp so your trial stays controlled."
+        body="Open the live portals and demo school website, download the portable apps and explore at your own pace. Demo logins are created by our team on WhatsApp so your trial stays controlled."
         primary={{ href: "#demo-access", label: "Request a test login" }}
         secondary={{ href: "/contact", label: "Talk to the team" }}
       />
@@ -138,6 +140,40 @@ export default function DemoAppsPage() {
               </Reveal>
             ))}
           </div>
+
+          <Reveal>
+            <div className="demo-website">
+              <div className="demo-website-copy">
+                <span className="tag tag--green">No login needed</span>
+                <h3>See the school website that comes with the demo.</h3>
+                <p>{DEMO_WEBSITE.body}</p>
+                <ul className="demo-points">
+                  {DEMO_WEBSITE.points.map((point) => (
+                    <li key={point}><RiCheckLine /> {point}</li>
+                  ))}
+                </ul>
+                <div className="demo-card-actions">
+                  <a
+                    href={DEMO_WEBSITE.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-primary"
+                  >
+                    Open demo website <RiExternalLinkLine />
+                  </a>
+                  <Link href="/solutions#website" className="text-link">
+                    See website solution <RiArrowRightLine />
+                  </Link>
+                </div>
+              </div>
+              <BrowserFrame
+                src={DEMO_WEBSITE.image}
+                alt={DEMO_WEBSITE.alt}
+                url="web.edura.us.ci"
+                sizes="(max-width: 900px) 100vw, 50vw"
+              />
+            </div>
+          </Reveal>
 
           <div className="demo-warning">
             <RiInformationLine />

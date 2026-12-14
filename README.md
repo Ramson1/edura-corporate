@@ -51,6 +51,7 @@ npm start
 - `https://admin.edura.us.ci`
 - `https://student.edura.us.ci`
 - `https://staff.edura.us.ci`
+- `https://web.edura.us.ci` (public demo school website, no login)
 
 The Attendance APK and the portable Inventory and Offline CBT Windows apps are
 hosted as public assets on the GitHub release `demo-apps-v1` in this repository.

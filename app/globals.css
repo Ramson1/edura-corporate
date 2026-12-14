@@ -3866,3 +3866,52 @@ button {
     padding: 22px;
   }
 }
+
+.demo-website {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  align-items: center;
+  gap: 44px;
+  margin-top: 26px;
+  padding: 32px;
+  border: 1px solid var(--blue-mid);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(120deg, #eef5ff 0%, #ffffff 60%, #fff8e8 100%);
+}
+
+.demo-website-copy .tag {
+  margin-bottom: 14px;
+}
+
+.demo-website-copy h3 {
+  font-size: clamp(1.4rem, 2.3vw, 1.85rem);
+  letter-spacing: -0.03em;
+}
+
+.demo-website-copy > p {
+  margin-top: 10px;
+  color: var(--body);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.demo-website .demo-points {
+  margin: 16px 0 0;
+}
+
+.demo-website .demo-card-actions {
+  margin-top: 22px;
+  padding-top: 0;
+}
+
+.demo-website .browser {
+  box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 900px) {
+  .demo-website {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    padding: 24px;
+  }
+}
